@@ -1,0 +1,2 @@
+# my-okr
+set okr
